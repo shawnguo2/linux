@@ -16,6 +16,8 @@
 	compatible = "hisilicon,hi3798cv200-poplar", "hisilicon,hi3798cv200";
 
 	aliases {
+		mmc0 = &emmc;
+		mmc1 = &sd0;
 		serial0 = &uart0;
 		serial2 = &uart2;
 	};
